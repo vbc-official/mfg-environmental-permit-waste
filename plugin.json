@@ -1,0 +1,17 @@
+{
+  "name": "mfg-environmental-permit-waste",
+  "displayName": "Quản lý Giấy phép môi trường và phân loại xử lý chất thải nguy hại",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mfg-environmental-permit-waste",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quản lý Giấy phép môi trường và phân loại xử lý chất thải nguy hại - hệ thống tuân thủ pháp luật môi trường tại nhà máy: phân loại tại nguồn chất thải rắn | AI Skill Sản xuất & ISO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mfg-environmental-permit-waste cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mfg-environmental-permit-waste"
+  ]
+}
